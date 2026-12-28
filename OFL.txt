@@ -1,8 +1,6 @@
-Copyright (c) 2026 toastedbread (domi), with Reserved Font Name "PebbleSans".
-Portions Copyright (c) Google LLC (Noto Fonts).
-This Font Software is licensed under the SIL Open Font License, Version 1.1.
-This license is copied below, and is also available with a FAQ at:
-https://openfontlicense.org
+Copyright (c) 2026 toastedbread (domi), with Reserved Font Name "Pebble Sans".
+Portions Copyright The Noto Project Authors (https://github.com/notofonts).
+Portions Copyright Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
 
 
 -----------------------------------------------------------
