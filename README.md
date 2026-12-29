@@ -24,6 +24,37 @@ Installation
 1. Download the latest PebbleSans.zip from the Releases page (or click Code → Download ZIP).
 2. Extract the archive and double-click PebbleSans2.ttf (and PebbleSansTibetan.ttf if needed) to install via your system's Font Book / Fonts settings.
 
+## 🌐 Use on the Web
+
+### Option 1: One-Line HTML Embed (Easiest)
+Paste this into your `<head>` tag:
+
+```html
+<link rel="stylesheet" href="https://jsdelivr.net">
+```
+
+Then use it in your CSS (including Tibetan fallback):
+```css
+body {
+  font-family: 'PebbleSans', 'PebbleSans Tibetan', sans-serif;
+}
+```
+
+### Option 2: Direct CSS `@font-face`
+```css
+@font-face {
+  font-family: 'PebbleSans';
+  src: url('https://jsdelivr.net') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PebbleSans Tibetan';
+  src: url('https://jsdelivr.net') format('truetype');
+  font-display: swap;
+}
+```
+
 License & Attribution
 
 Copyright © 2026 toastedbread (domi), with Reserved Font Name "PebbleSans".
