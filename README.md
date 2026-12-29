@@ -12,7 +12,7 @@ Features
 • Companion Tibetan Font: Includes PebbleSansTibetan.ttf for Tibetan script support.
 
 Included Files
-PebbleSans2.ttf
+PebbleSans.ttf
 	Main font file (56,470 characters)
 PebbleSansTibetan.ttf
 	Companion font for Tibetan script
@@ -22,7 +22,7 @@ OFL.txt
 Installation
 
 1. Download the latest PebbleSans.zip from the Releases page (or click Code → Download ZIP).
-2. Extract the archive and double-click PebbleSans2.ttf (and PebbleSansTibetan.ttf if needed) to install via your system's Font Book / Fonts settings.
+2. Extract the archive and double-click PebbleSans.ttf (and PebbleSansTibetan.ttf if needed) to install via your system's Font Book / Fonts settings.
 
 ## 🌐 Use on the Web
 
@@ -30,7 +30,7 @@ Installation
 Paste this into your `<head>` tag:
 
 ```html
-<link rel="stylesheet" href="https://jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/toastedbread02/PebbleSans@main/pebblesans.css">
 ```
 
 Then apply the font in your CSS:
@@ -44,15 +44,13 @@ body {
 ```css
 @font-face {
   font-family: 'PebbleSans';
-  src: url('https://jsdelivr.net') format('woff2'),
-       url('https://jsdelivr.net') format('truetype');
+  src: url('https://cdn.jsdelivr.net/gh/toastedbread02/PebbleSans@main/PebbleSans.woff2') format('woff2');
   font-display: swap;
 }
 
 @font-face {
   font-family: 'PebbleSans Tibetan';
-  src: url('https://jsdelivr.net') format('woff2'),
-       url('https://jsdelivr.net') format('truetype');
+  src: url('https://cdn.jsdelivr.net/gh/toastedbread02/PebbleSans@main/PebbleSansTibetan.woff2') format('woff2');
   font-display: swap;
 }
 ```

@@ -1,19 +1,10 @@
-/* PebbleSans Main Font */
 @font-face {
   font-family: 'PebbleSans';
-  src: url('https://jsdelivr.net') format('woff2'),
-       url('https://jsdelivr.net') format('truetype');
-  font-weight: normal;
-  font-style: normal;
+  src: url('PebbleSans.woff2') format('woff2');
   font-display: swap;
 }
-
-/* PebbleSans Tibetan Extension */
 @font-face {
   font-family: 'PebbleSans Tibetan';
-  src: url('https://jsdelivr.net') format('woff2'),
-       url('https://jsdelivr.net') format('truetype');
-  font-weight: normal;
-  font-style: normal;
+  src: url('PebbleSansTibetan.woff2') format('woff2');
   font-display: swap;
 }
