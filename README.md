@@ -33,7 +33,7 @@ Paste this into your `<head>` tag:
 <link rel="stylesheet" href="https://jsdelivr.net">
 ```
 
-Then use it in your CSS (including Tibetan fallback):
+Then apply the font in your CSS:
 ```css
 body {
   font-family: 'PebbleSans', 'PebbleSans Tibetan', sans-serif;
@@ -44,13 +44,15 @@ body {
 ```css
 @font-face {
   font-family: 'PebbleSans';
-  src: url('https://jsdelivr.net') format('truetype');
+  src: url('https://jsdelivr.net') format('woff2'),
+       url('https://jsdelivr.net') format('truetype');
   font-display: swap;
 }
 
 @font-face {
   font-family: 'PebbleSans Tibetan';
-  src: url('https://jsdelivr.net') format('truetype');
+  src: url('https://jsdelivr.net') format('woff2'),
+       url('https://jsdelivr.net') format('truetype');
   font-display: swap;
 }
 ```
